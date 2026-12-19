@@ -14,4 +14,3 @@ I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engine
 
 One vendor MFA exception, from request to approval to follow-up. I'll use fictional records to show a failing run when that exception expires, then a passing run after a documented decision resolves the finding. The run report will show what was checked and why it passed or failed.
 
-**Status:** In progress. This is a portfolio simulation with fictional data. The workflow and test results aren't published yet.
