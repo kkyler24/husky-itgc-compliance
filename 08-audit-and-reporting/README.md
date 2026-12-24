@@ -17,7 +17,3 @@ Show what the project implemented, what the evidence supports, and what still ne
 - Audit findings and remediation tracker
 - Evidence index
 - Final project report
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.

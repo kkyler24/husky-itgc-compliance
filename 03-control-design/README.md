@@ -17,7 +17,3 @@ Turn the selected controls into rules people can follow and testers can verify.
 - Control specifications
 - Supporting policies and procedures
 - Lab architecture and evidence requirements
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.

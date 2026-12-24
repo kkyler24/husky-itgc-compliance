@@ -17,7 +17,3 @@ Implement selected controls in a reproducible, temporary AWS sandbox using Terra
 - Terraform configurations for the selected controls
 - Deployment and teardown instructions
 - Deployment and cleanup evidence from an actual run
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.

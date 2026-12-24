@@ -17,7 +17,3 @@ Prove whether the selected controls work by comparing expected behavior with wha
 - Test plan and test cases
 - Pass/fail results with supporting evidence
 - Retest record
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.

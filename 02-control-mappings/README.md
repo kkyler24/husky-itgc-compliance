@@ -17,7 +17,3 @@ Use the prioritized risks and applicable requirements to choose 10 IT general co
 - Framework and scope rationale
 - Risk-to-control map with 10 selected ITGCs
 - Notes on uncovered risks and follow-up decisions
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.

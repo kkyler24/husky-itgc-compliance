@@ -18,7 +18,3 @@ Turn the Husky Engines case evidence into a prioritized risk register that expla
 - Preliminary risk register covering all 11 risks
 - Risk assessment and scoring methodology
 - Risk selection and prioritization rationale with links to case evidence
-
-## Current completion status
-
-**In progress.** Eleven risks have been identified and their statements drafted. The scoring method is not finalized, no risk scores are recorded here, and the preliminary register is not yet complete.

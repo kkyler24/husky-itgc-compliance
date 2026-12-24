@@ -8,16 +8,16 @@ I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engine
 
 I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks** and a target of **10 IT general controls (ITGCs)**. A control can address more than one risk, and a risk may need more than one control.
 
-| Phase | Status | What this phase will produce |
-| --- | --- | --- |
-| [01. Risk management](./01-risk-management/README.md) | In progress | Preliminary risk register covering all 11 risks |
-| [02. Control mappings](./02-control-mappings/README.md) | Planned | Framework and scope rationale |
-| [03. Control design](./03-control-design/README.md) | Planned | Control specifications |
-| [04. Technical implementation](./04-technical-implementation/README.md) | Planned | Terraform configurations for the selected controls |
-| [05. Control testing](./05-control-testing/README.md) | Planned | Test plan and test cases |
-| [06. Compliance automation](./06-compliance-automation/README.md) | Planned | Automation scripts and GitHub Actions workflows |
-| [07. Exception management](./07-exception-management/README.md) | Planned | Exception procedure and review queue |
-| [08. Audit and reporting](./08-audit-and-reporting/README.md) | Planned | Audit findings and remediation tracker |
+| Phase | What this phase will produce |
+| --- | --- |
+| [01. Risk management](./01-risk-management/README.md) | Preliminary risk register covering all 11 risks |
+| [02. Control mappings](./02-control-mappings/README.md) | Framework and scope rationale |
+| [03. Control design](./03-control-design/README.md) | Control specifications |
+| [04. Technical implementation](./04-technical-implementation/README.md) | Terraform configurations for the selected controls |
+| [05. Control testing](./05-control-testing/README.md) | Test plan and test cases |
+| [06. Compliance automation](./06-compliance-automation/README.md) | Automation scripts and GitHub Actions workflows |
+| [07. Exception management](./07-exception-management/README.md) | Exception procedure and review queue |
+| [08. Audit and reporting](./08-audit-and-reporting/README.md) | Audit findings and remediation tracker |
 
 The numbered folders are the roadmap for new work. Existing folders and files are still in place.
 

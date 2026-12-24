@@ -17,7 +17,3 @@ Automate repeatable checks for two or three selected controls and keep a record 
 - Automation scripts and GitHub Actions workflows
 - Run log with links to evidence
 - Weekly check report format
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.

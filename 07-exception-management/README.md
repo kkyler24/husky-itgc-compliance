@@ -17,7 +17,3 @@ Give teams a way to request, review, and close time-limited exceptions to contro
 - Exception procedure and review queue
 - Exception register tied to risks and controls
 - Expiry and follow-up test evidence
-
-## Current completion status
-
-**Planned.** The checklist and deliverables describe future work, not completed results.
