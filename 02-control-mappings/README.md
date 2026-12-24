@@ -1,19 +1,5 @@
-# Phase 02: Control mappings
+# 2. Control mappings
+
+I’m using the risk register to choose 10 IT general controls and explain how each one addresses the risks and requirements that apply to Husky Engines.
 
 [Back to Project Deliverables](../README.md#project-deliverables)
-
-## Phase objective
-
-Use the prioritized risks and applicable requirements to choose 10 IT general controls (ITGCs) and explain why each belongs in scope.
-
-## Completion checklist
-
-- [ ] Document which frameworks or requirements are relevant and why.
-- [ ] Select 10 ITGCs and map each to the risks it addresses. One control can address several risks, and a risk may need several controls.
-- [ ] Document selection rationale and flag any risks not fully covered by the selected controls.
-
-## Expected deliverables
-
-- Framework and scope rationale
-- Risk-to-control map with 10 selected ITGCs
-- Notes on uncovered risks and follow-up decisions

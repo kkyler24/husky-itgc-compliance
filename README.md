@@ -8,18 +8,14 @@ I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engine
 
 I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks** and a target of **10 IT general controls (ITGCs)**. A control can address more than one risk, and a risk may need more than one control.
 
-| Phase | What this phase will produce |
-| --- | --- |
-| [01. Risk management](./01-risk-management/README.md) | Preliminary risk register covering all 11 risks |
-| [02. Control mappings](./02-control-mappings/README.md) | Framework and scope rationale |
-| [03. Control design](./03-control-design/README.md) | Control specifications |
-| [04. Technical implementation](./04-technical-implementation/README.md) | Terraform configurations for the selected controls |
-| [05. Control testing](./05-control-testing/README.md) | Test plan and test cases |
-| [06. Compliance automation](./06-compliance-automation/README.md) | Automation scripts and GitHub Actions workflows |
-| [07. Exception management](./07-exception-management/README.md) | Exception procedure and review queue |
-| [08. Audit and reporting](./08-audit-and-reporting/README.md) | Audit findings and remediation tracker |
-
-The numbered folders group deliverables by phase. Existing folders and files are still in place.
+1. [Risk management](./01-risk-management/README.md)
+2. [Control mappings](./02-control-mappings/README.md)
+3. [Control design](./03-control-design/README.md)
+4. [Technical implementation](./04-technical-implementation/README.md)
+5. [Control testing](./05-control-testing/README.md)
+6. [Compliance automation](./06-compliance-automation/README.md)
+7. [Exception management](./07-exception-management/README.md)
+8. [Audit and reporting](./08-audit-and-reporting/README.md)
 
 <details>
 <summary>Original project notes</summary>

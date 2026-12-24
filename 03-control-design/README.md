@@ -1,19 +1,5 @@
-# Phase 03: Control design
+# 3. Control design
+
+I’m turning the selected controls into rules Husky Engines could put into practice. That means defining who owns each control, what it should do, and what evidence would show it’s working.
 
 [Back to Project Deliverables](../README.md#project-deliverables)
-
-## Phase objective
-
-Turn the selected controls into rules people can follow and testers can verify.
-
-## Completion checklist
-
-- [ ] Define each control's owner, scope, trigger or frequency, and expected behavior.
-- [ ] Specify what evidence will show the control worked and how failures should be handled.
-- [ ] Document supporting policies, procedures, and the design for the controls chosen for the lab.
-
-## Expected deliverables
-
-- Control specifications
-- Supporting policies and procedures
-- Lab architecture and evidence requirements
