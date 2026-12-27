@@ -1,6 +1,6 @@
-# 1. Risk management
+# Risk Assessment
 
-I’m using the Husky Engines case to assess 11 risks before deciding which IT general controls to build and test. I wanted the reasoning to be visible alongside the numbers: what the case shows, what it doesn’t, and why each scenario matters to the business.
+I used the Husky Engines case to identify, assess, and prioritize 11 risks before deciding which IT general controls (ITGCs) to build and test. For each risk, I wrote a statement that connects the underlying issue to what could happen and how it could affect the business. I documented the supporting evidence and explained my likelihood and impact ratings so readers can see what the case supports and what remains uncertain.
 
 - [View the risk register on GitHub](./risk-register.md).
 - [Download the Excel risk register](./risk-register.xlsx).
@@ -8,7 +8,7 @@ I’m using the Husky Engines case to assess 11 risks before deciding which IT g
 
 ## How I scored the risks
 
-I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed by [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final). I rated **likelihood** and **impact** independently, then multiplied them to get the **inherent risk score**.
+I used a case-based, semi-quantitative approach to assess inherent risk over a 12-month period. My 5×5 scale was informed by [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final). I rated **likelihood** and **impact** independently, then multiplied them to get the **inherent risk score**.
 
 | Score | Likelihood | Impact |
 | --- | --- | --- |

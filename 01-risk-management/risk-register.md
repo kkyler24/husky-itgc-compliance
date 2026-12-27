@@ -1,6 +1,6 @@
 # Husky Engines Risk Register
 
-[Assessment examples and scoring methodology](./README.md) · [Download the Excel register](./risk-register.xlsx)
+[Risk Assessment](./risk-assessment.md) · [Download the Excel register](./risk-register.xlsx)
 
 This is the read-only view of the working Excel register. Scan the scores below, then open any record for its risk statement, evidence, and the reasoning behind its likelihood and impact ratings. All 11 inherent risk assessments have been reviewed. Risk categories and proposed risk owners are assigned for the project; treatment and residual assessment remain pending.
 
