@@ -19,30 +19,34 @@ I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed
 
 **Working score bands:** Low 1–4 · Moderate 5–11 · High 12–19 · Critical 20–25.
 
-## Risk assessments
+## Risk assessment examples
 
-The detailed sections below reflect the six reviewed assessments. The workbook also retains the five other risk statements and their proposed ratings as working material.
-
-| Risk | Likelihood | Impact | Inherent risk |
-| --- | ---: | ---: | --- |
-| RC-01: Inconsistent MFA enforcement | 4/5 | 5/5 | 20/25 (Critical) |
-| RC-02: Incomplete cloud audit logging | 3/5 | 4/5 | 12/25 (High) |
-| RC-03: Inadequate storage encryption | 3/5 | 4/5 | 12/25 (High) |
-| RC-04: Inadequate infrastructure and software change management | 4/5 | 5/5 | 20/25 (Critical) |
-| RC-05: Untested backup recovery | 3/5 | 4/5 | 12/25 (High) |
-| RC-06: Inconsistent vulnerability scanning | 4/5 | 4/5 | 16/25 (High) |
+Two Critical risks and one High risk show how I went from case evidence to a score. The High example, RC-07, is still proposed.
 
 ### RC-01: Inconsistent MFA enforcement
 
-**Risk statement:** Due to MFA not being enforced on the Fleet operation platform and the source code repository, this could result in an attacker gaining unauthorized access to critical systems and source code. This could potentially result in threat to human safety, financial loss and reputational damage.
+**Risk statement**
 
-**Supporting case evidence:** Case Part 3, Records: Identity report (November). 1,412 accounts; 861 enrolled in MFA. Email and customer portal require it; Fleet Operations Platform and source code repository use passwords only.
+> Due to MFA not being enforced on the Fleet operation platform and the source code repository, this could result in an attacker gaining unauthorized access to critical systems and source code. This could potentially result in threat to human safety, financial loss and reputational damage.
 
-**Likelihood: 4/5 · Impact: 5/5 · Inherent risk: 20/25 (Critical)**
+**Supporting case evidence**
 
-**Likelihood justification:** Credential abuse is a documented initial-access concern in the 2026 Verizon Data Breach Investigations Report. The absence of enforced MFA on the Fleet Operations Platform and source code repository increases exposure to unauthorized access through compromised credentials. Industry breach data is not a probability estimate for Husky. [Verizon 2026 DBIR, p. 16](https://www.verizon.com/business/resources/T77a/reports/2026-dbir-data-breach-investigations-report.pdf#page=16).
+- Case Part 3, Records: November identity report.
+- 861 of 1,412 accounts were enrolled in MFA.
+- Email and the customer portal require MFA.
+- The Fleet Operations Platform and source code repository use passwords only.
 
-**Impact justification:** Unauthorized access to systems supporting autonomous vehicle operations could compromise sensitive data, intellectual property and safety-critical software, potentially resulting in severe physical harm, loss of life, operational disruption, financial and legal liability, and threats to organizational viability.
+**Risk assessment**
+
+![Likelihood 4/5 (Likely); impact 5/5 (Catastrophic); inherent risk 20/25 (Critical).](./assets/rc-01-score.svg)
+
+**Likelihood justification: 4**
+
+Credential abuse is a documented initial-access concern in the 2026 Verizon Data Breach Investigations Report. The absence of enforced MFA on the Fleet Operations Platform and source code repository increases exposure to unauthorized access through compromised credentials. Industry breach data is not a probability estimate for Husky. [Verizon 2026 DBIR, p. 16](https://www.verizon.com/business/resources/T77a/reports/2026-dbir-data-breach-investigations-report.pdf#page=16).
+
+**Impact justification: 5**
+
+Unauthorized access to systems supporting autonomous vehicle operations could compromise sensitive data, intellectual property and safety-critical software, potentially resulting in severe physical harm, loss of life, operational disruption, financial and legal liability, and threats to organizational viability.
 
 **Risk scenario**
 
@@ -60,6 +64,88 @@ flowchart TD
     class C effect
     class D consequence
 ```
+
+### RC-04: Inadequate infrastructure and software change management
+
+**Risk statement**
+
+> Inadequately reviewed infrastructure and software changes could result in infrastructure misconfigurations, unexpected software behavior, compatibility issues, system failures, or unauthorized access and disclosure of information. These events could lead to operational disruptions, loss of revenue, increased remediation costs, and reputational damage, as well as potential threats to human safety if a change affects a safety-critical vehicle system.
+
+**Supporting case evidence**
+
+- Case Part 3, Records: cloud account summary and change records.
+- Fourteen engineers make changes directly in the main AWS account without documented approvals.
+- Driving software releases have two approvers; firmware 4.2.1 had one.
+- Customer portal changes use tickets and peer review.
+- Case Part 4, record 4: documented firmware testing was limited to perception regression.
+
+**Risk assessment**
+
+![Likelihood 4/5 (Likely); impact 5/5 (Catastrophic); inherent risk 20/25 (Critical).](./assets/rc-04-score.svg)
+
+**Likelihood justification: 4**
+
+Likely (4). Direct infrastructure changes by 14 engineers without recorded approval create recurring opportunities for misconfiguration or erroneous changes. Firmware 4.2.1 had only one recorded approver. Driving software and portal review practices show the weakness is not universal.
+
+**Impact justification: 5**
+
+Catastrophic (5). If inadequately reviewed changes affect safety-critical firmware or related vehicle systems, unexpected behavior could cause severe injury or loss of life.
+
+**Risk scenario**
+
+```mermaid
+flowchart TD
+    A["Inadequately reviewed firmware change"] --> B["Unexpected vehicle system behavior"]
+    B --> C["Safety-critical system failure"]
+    C --> D["Potential severe injury or loss of life"]
+    classDef gap fill:#DCEEFF,stroke:#3476AD,color:#142B45,stroke-width:1.5px
+    classDef event fill:#FFF1CF,stroke:#A97016,color:#422C0E,stroke-width:1.5px
+    classDef effect fill:#EEE6FF,stroke:#7654B5,color:#32214F,stroke-width:1.5px
+    classDef consequence fill:#FDE5E8,stroke:#AF4A60,color:#521E2B,stroke-width:1.5px
+    class A gap
+    class B event
+    class C effect
+    class D consequence
+```
+
+### RC-07: Inadequate incident response preparedness and documentation management
+
+**Risk statement**
+
+> Outdated incident response documentation, obsolete personnel assignments, inadequate policy lifecycle management, and insufficient response testing could result in unclear responsibilities, inconsistent security practices, delayed incident escalation, ineffective containment, and prolonged recovery. These weaknesses could exacerbate security incidents, resulting in operational disruption, regulatory noncompliance where applicable, financial loss, reputational damage, and potential threats to human safety.
+
+**Supporting case evidence**
+
+- Incident Response Plan last updated in February 2022.
+- The security lead named in the plan left Husky in 2024.
+- No documented incident response exercises.
+- Several security policies have not been updated since 2021 or 2022.
+- The Vendor Management Policy remains a draft from 2020.
+- The customer portal team maintains a separate incident response plan and tests it annually.
+
+**Proposed risk assessment**
+
+![Likelihood 3/5 (Possible); impact 4/5 (Major); inherent risk 12/25 (High).](./assets/rc-07-score.svg)
+
+**Likelihood justification: 3**
+
+Obsolete personnel assignments, outdated documentation and the absence of documented response exercises create a credible possibility of an ineffective or uncoordinated response during an incident.
+
+However, these deficiencies do not directly increase the probability of an incident occurring. They increase the probability of an ineffective response once an incident occurs.
+
+**Impact justification: 4**
+
+Ineffective incident response could result in:
+
+- Delayed incident escalation and containment.
+- Missed regulatory or contractual notification deadlines.
+- Prolonged system downtime.
+- Increased recovery costs.
+- Greater financial and reputational damage.
+
+An important evidence distinction: Husky's compliance lead claims that policies are reviewed annually. Outdated version dates alone do not prove that reviews never occurred, although the obsolete personnel assignments demonstrate that the incident response plan is not fully current.
+
+## Other risks
 
 ### RC-02: Incomplete cloud audit logging
 
@@ -87,35 +173,6 @@ Missing logs don’t give someone access. They can let activity go unnoticed (th
 
 **Impact justification:** Major (4). Unauthorized disclosure of affected data could cause material financial loss, reputational damage and loss of competitive advantage if sensitive business data is involved. Exact object contents and access permissions are unknown; catastrophic safety impact is not established.
 
-### RC-04: Inadequate infrastructure and software change management
-
-**Risk statement:** Inadequately reviewed infrastructure and software changes could result in infrastructure misconfigurations, unexpected software behavior, compatibility issues, system failures, or unauthorized access and disclosure of information. These events could lead to operational disruptions, loss of revenue, increased remediation costs, and reputational damage, as well as potential threats to human safety if a change affects a safety-critical vehicle system.
-
-**Supporting case evidence:** Case Part 3, Records: Cloud account summary and change records. 14 engineers change main AWS infrastructure directly; no approval record. Driving releases have two approvers; firmware 4.2.1 has one. Portal changes use tickets and peer review. Part 4, record 4: firmware test limited to documented perception regression.
-
-**Likelihood: 4/5 · Impact: 5/5 · Inherent risk: 20/25 (Critical)**
-
-**Likelihood justification:** Likely (4). Direct infrastructure changes by 14 engineers without recorded approval create recurring opportunities for misconfiguration or erroneous changes. Firmware 4.2.1 had only one recorded approver. Driving software and portal review practices show the weakness is not universal.
-
-**Impact justification:** Catastrophic (5). If inadequately reviewed changes affect safety-critical firmware or related vehicle systems, unexpected behavior could cause severe injury or loss of life.
-
-**Risk scenario**
-
-```mermaid
-flowchart TD
-    A["Inadequately reviewed firmware change"] --> B["Unexpected vehicle system behavior"]
-    B --> C["Safety-critical system failure"]
-    C --> D["Potential severe injury or loss of life"]
-    classDef gap fill:#DCEEFF,stroke:#3476AD,color:#142B45,stroke-width:1.5px
-    classDef event fill:#FFF1CF,stroke:#A97016,color:#422C0E,stroke-width:1.5px
-    classDef effect fill:#EEE6FF,stroke:#7654B5,color:#32214F,stroke-width:1.5px
-    classDef consequence fill:#FDE5E8,stroke:#AF4A60,color:#521E2B,stroke-width:1.5px
-    class A gap
-    class B event
-    class C effect
-    class D consequence
-```
-
 ### RC-05: Untested backup recovery
 
 **Risk statement:** The absence of documented backup restoration testing for the Fleet Operations Platform could result in incomplete or unsuccessful data recovery following a system failure or disruptive event. This could lead to permanent data loss, prolonged operational downtime, delayed recovery, financial loss, and reputational damage.
@@ -141,12 +198,6 @@ The weekly snapshot schedule raises a separate question about how much data Husk
 **Likelihood justification:** Likely (4). An on-request scanning schedule creates recurring opportunities for vulnerabilities to remain undiscovered as systems and threats change. Exploitation is credible because detection may be delayed, but the case does not establish specific exploitable vulnerabilities or actual compromise.
 
 **Impact justification:** Major (4). Successful exploitation could lead to unauthorized access, data disclosure, ransomware or prolonged disruption of cloud-supported operations, with material recovery costs and contractual or regulatory consequences where applicable. There is insufficient evidence to rate this general exposure catastrophic.
-
-## Additional risks recorded in the register
-
-### RC-07: Inadequate incident response preparedness and documentation management
-
-**Risk statement:** Outdated incident response documentation, obsolete personnel assignments, inadequate policy lifecycle management, and insufficient response testing could result in unclear responsibilities, inconsistent security practices, delayed incident escalation, ineffective containment, and prolonged recovery. These weaknesses could exacerbate security incidents, resulting in operational disruption, regulatory noncompliance where applicable, financial loss, reputational damage, and potential threats to human safety.
 
 ### RC-08: Inadequate third-party AI oversight
 

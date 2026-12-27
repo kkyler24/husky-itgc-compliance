@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="106" viewBox="0 0 660 106" role="img">
+<title>Likelihood 3/5 (Possible); impact 4/5 (Major); inherent risk 12/25 (High).</title>
+<rect x="1" y="1" width="658" height="104" rx="13" fill="#1c1c1c" stroke="#394047"/>
+<g font-family="system-ui, sans-serif">
+<text x="16" y="26" fill="#c0c4c8" font-size="14">Likelihood</text>
+<text x="16" y="58" fill="#fff" font-size="27" font-weight="700">3/5</text>
+
+<text x="16" y="86" fill="#eee" font-size="15">Possible</text>
+<text x="236" y="26" fill="#c0c4c8" font-size="14">Impact</text>
+<text x="236" y="58" fill="#fff" font-size="27" font-weight="700">4/5</text>
+
+<text x="236" y="86" fill="#eee" font-size="15">Major</text>
+<text x="456" y="26" fill="#c0c4c8" font-size="14">Inherent risk</text>
+<text x="456" y="58" fill="#ff9a58" font-size="27" font-weight="700">12/25</text>
+<rect x="456" y="72" width="47" height="20" rx="10" fill="#483126"/>
+<text x="464" y="86" fill="#ff9a58" font-size="12" font-weight="700">High</text>
+</g></svg>
