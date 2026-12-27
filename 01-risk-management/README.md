@@ -2,6 +2,7 @@
 
 I’m using the Husky Engines case to assess 11 risks before deciding which IT general controls to build and test. I wanted the reasoning to be visible alongside the numbers: what the case shows, what it doesn’t, and why each scenario matters to the business.
 
+- [View the risk register on GitHub](./risk-register.md).
 - [Download the Excel risk register](./risk-register.xlsx). It keeps all 11 risk records together, along with the fields for ownership, treatment, and residual risk.
 - [Read the original case study](https://github.com/kkyler24/husky-engines-case-study).
 
