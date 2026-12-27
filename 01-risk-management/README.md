@@ -19,8 +19,6 @@ I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed
 
 **Working score bands:** Low 1–4 · Moderate 5–11 · High 12–19 · Critical 20–25.
 
-I distinguished case evidence from assumptions and did not give credit for safeguards the case doesn’t establish. Inherent scores are not residual scores. Control selection and treatment decisions are separate from this assessment. This is a baseline ITGC exercise, not a FedRAMP or automotive safety determination.
-
 ## Risk assessments
 
 The detailed sections below reflect the six reviewed assessments. The workbook also retains the five other risk statements and their proposed ratings as working material.
