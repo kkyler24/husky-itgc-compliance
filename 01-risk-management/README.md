@@ -22,7 +22,7 @@ I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed
 
 ## Risk assessment examples
 
-Two Critical risks and one High risk show how I went from case evidence to a score. The High example, RC-07, is still proposed.
+Two Critical risks and one High risk show how I went from case evidence to a score. All 11 inherent risk assessments are reviewed: three Critical and eight High.
 
 ### RC-01: Inconsistent MFA enforcement
 
@@ -124,7 +124,7 @@ flowchart TD
 - The Vendor Management Policy remains a draft from 2020.
 - The customer portal team maintains a separate incident response plan and tests it annually.
 
-**Proposed risk assessment**
+**Risk assessment**
 
 ![Likelihood 3/5 (Possible); impact 4/5 (Major); inherent risk 12/25 (High).](./assets/rc-07-score.svg)
 
@@ -186,7 +186,7 @@ An important evidence distinction: Husky's compliance lead claims that policies 
 
 **Supporting case evidence:** Case Part 1, Marcus: supplier AI practices have not been examined. Part 3, Vendors and AI records: Merlion firmware uses ML for heat and sensor fusion; Hanbit uses AI vision inspection; LabelForge uses AI-assisted labeling. No vendor contract asks about AI.
 
-**Proposed inherent risk score:** 15/25 (High)
+**Inherent risk score:** 20/25 (Critical)
 
 ### RC-09: Inadequate risk-based vendor assessments
 
@@ -194,7 +194,7 @@ An important evidence distinction: Husky's compliance lead claims that policies 
 
 **Supporting case evidence:** Case Part 2, Mei-Lin: smaller contracts do not need full review. Part 3, Vendors: suppliers provide compute units, chassis, maps and labeled data. Vendor Management Policy remains a 2020 draft. Part 4, records 5 and 8: Merlion internal lot qualification; root-cause reports at its discretion.
 
-**Proposed inherent risk score:** 15/25 (High)
+**Inherent risk score:** 15/25 (High)
 
 ### RC-10: Inadequate AI inventory and model governance
 
@@ -202,7 +202,7 @@ An important evidence distinction: Husky's compliance lead claims that policies 
 
 **Supporting case evidence:** Case Part 3, Records: AI. No AI-system inventory; model releases use two-person engineering sign-off with no outside-engineering review. Training-data sources are tracked in engineering spreadsheets. Systems and owners: AI Engineering owns the model training pipeline.
 
-**Proposed inherent risk score:** 15/25 (High)
+**Inherent risk score:** 15/25 (High)
 
 ### RC-11: Inadequate third-party vehicle access management
 
@@ -210,6 +210,6 @@ An important evidence distinction: Husky's compliance lead claims that policies 
 
 **Supporting case evidence:** Case Part 3, FuelPoint procedure v1 (2025) and agreement: install-set keypad code sent by onboarding email; attendants fuel, inspect and release trucks via tablet; fuel cards kept at register. Audit on 30 days’ notice. ASM-001–003 are simulation assumptions, not findings.
 
-**Proposed inherent risk score:** 15/25 (High)
+**Inherent risk score:** 15/25 (High)
 
 [Back to Project Deliverables](../README.md#project-deliverables)

@@ -2,7 +2,7 @@
 
 [Assessment examples and scoring methodology](./README.md) · [Download the Excel register](./risk-register.xlsx)
 
-This is the read-only view of the working Excel register. Scan the scores below, then open any record for its risk statement, evidence, and the reasoning behind its likelihood and impact ratings. **Proposed** scores are not yet reviewed.
+This is the read-only view of the working Excel register. Scan the scores below, then open any record for its risk statement, evidence, and the reasoning behind its likelihood and impact ratings. All 11 inherent risk assessments have been reviewed. Risk ownership, treatment and residual assessment remain pending.
 
 | ID | Risk | Likelihood | Impact | Inherent score | Review |
 | --- | --- | ---: | ---: | ---: | --- |
@@ -12,11 +12,11 @@ This is the read-only view of the working Excel register. Scan the scores below,
 | RC-04 | Inadequate infrastructure and software change management | 4/5 | 5/5 | **20/25 · Critical** | Reviewed |
 | RC-05 | Untested backup recovery | 3/5 | 4/5 | **12/25 · High** | Reviewed |
 | RC-06 | Inconsistent vulnerability scanning | 4/5 | 4/5 | **16/25 · High** | Reviewed |
-| RC-07 | Inadequate incident response preparedness and documentation management | 3/5 | 4/5 | **12/25 · High** | Proposed |
-| RC-08 | Inadequate third-party AI oversight | 3/5 | 5/5 | **15/25 · High** | Proposed |
-| RC-09 | Inadequate risk-based vendor assessments | 3/5 | 5/5 | **15/25 · High** | Proposed |
-| RC-10 | Inadequate AI inventory and model governance | 3/5 | 5/5 | **15/25 · High** | Proposed |
-| RC-11 | Inadequate third-party vehicle access management | 3/5 | 5/5 | **15/25 · High** | Proposed |
+| RC-07 | Inadequate incident response preparedness and documentation management | 3/5 | 4/5 | **12/25 · High** | Reviewed |
+| RC-08 | Inadequate third-party AI oversight | 4/5 | 5/5 | **20/25 · Critical** | Reviewed |
+| RC-09 | Inadequate risk-based vendor assessments | 3/5 | 5/5 | **15/25 · High** | Reviewed |
+| RC-10 | Inadequate AI inventory and model governance | 3/5 | 5/5 | **15/25 · High** | Reviewed |
+| RC-11 | Inadequate third-party vehicle access management | 3/5 | 5/5 | **15/25 · High** | Reviewed |
 
 ## Risk records
 
@@ -114,13 +114,13 @@ Select a risk to expand it.
 </details>
 
 <details>
-<summary><strong>RC-08: Inadequate third-party AI oversight</strong> · 15/25 (High)</summary>
+<summary><strong>RC-08: Inadequate third-party AI oversight</strong> · 20/25 (Critical)</summary>
 
 **Risk statement:** Inadequate oversight of third-party AI systems and supplier AI practices may result in the integration of AI-enabled components or training data with unidentified vulnerabilities, inadequate safeguards, or unreliable performance, potentially compromising vehicle safety and resulting in physical harm, financial losses, legal liability, and reputational damage.
 
 **Supporting case evidence:** Case Part 1, Marcus: supplier AI practices have not been examined. Part 3, Vendors and AI records: Merlion firmware uses ML for heat and sensor fusion; Hanbit uses AI vision inspection; LabelForge uses AI-assisted labeling. No vendor contract asks about AI.
 
-**Likelihood justification:** Possible (3). Supplier AI is already embedded in components, inspection and training-data workflows. Husky lacks documented contractual AI requirements and leadership has not examined those practices. Actual supplier defects, ineffective safeguards or faulty data are not established.
+**Likelihood justification:** Likely (4). Husky's core business operations depend heavily on AI-enabled technologies provided by multiple critical suppliers. The absence of documented AI-specific supplier requirements and insufficient oversight of supplier AI practices create recurring opportunities for unidentified vulnerabilities, inadequate safeguards, unreliable performance or compromised training data to enter the product lifecycle. This extensive dependency and limited assurance support a likelihood rating of four, despite the absence of confirmed supplier AI failures.
 
 **Impact justification:** Catastrophic (5). Unidentified reliability or safety weaknesses in firmware, inspected components or training data could affect autonomous vehicle behavior and lead to severe physical harm or loss of life. This is a conditional product-safety consequence, not a confirmed defect or crash.
 
