@@ -3,12 +3,12 @@
 I’m using the Husky Engines case to assess 11 risks before deciding which IT general controls to build and test. I wanted the reasoning to be visible alongside the numbers: what the case shows, what it doesn’t, and why each scenario matters to the business.
 
 - [View the risk register on GitHub](./risk-register.md).
-- [Download the Excel risk register](./risk-register.xlsx). It keeps all 11 risk records together, along with the fields for ownership, treatment, and residual risk.
+- [Download the Excel risk register](./risk-register.xlsx).
 - [Read the original case study](https://github.com/kkyler24/husky-engines-case-study).
 
 ## How I scored the risks
 
-I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed by [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final). I rated **likelihood** and **impact** independently, then multiplied them to get the **inherent risk score**. The scales and bands below are working criteria for this project, not NIST requirements or measured probabilities.
+I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed by [NIST SP 800-30 Rev. 1](https://csrc.nist.gov/pubs/sp/800/30/r1/final). I rated **likelihood** and **impact** independently, then multiplied them to get the **inherent risk score**.
 
 | Score | Likelihood | Impact |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ I used a 12-month assessment horizon and a semi-quantitative 5×5 scale informed
 
 ## Risk assessment examples
 
-Two Critical risks and one High risk show how I went from case evidence to a score. All 11 inherent risk assessments are reviewed: three Critical and eight High.
+The examples below show how I went from case evidence to a score for two Critical risks and one High risk.
 
 ### RC-01: Inconsistent MFA enforcement
 
