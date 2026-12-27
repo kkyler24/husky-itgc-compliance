@@ -3,7 +3,6 @@
 I used the Husky Engines case to identify, assess, and prioritize 11 risks before deciding which IT general controls (ITGCs) to build and test. For each risk, I wrote a statement that connects the underlying issue to what could happen and how it could affect the business. I documented the supporting evidence and explained my likelihood and impact ratings so readers can see what the case supports and what remains uncertain.
 
 - [View the risk register on GitHub](./risk-register.md).
-- [Download the Excel risk register](./risk-register.xlsx).
 - [Read the original case study](https://github.com/kkyler24/husky-engines-case-study).
 
 ## How I scored the risks

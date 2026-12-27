@@ -1,6 +1,6 @@
 # Husky Engines Risk Register
 
-[Risk Assessment](./risk-assessment.md) · [Download the Excel register](./risk-register.xlsx)
+[Risk Assessment](./risk-assessment.md)
 
 One row per risk. Swipe or scroll right within the table to see the remaining columns.
 
