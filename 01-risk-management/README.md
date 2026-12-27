@@ -153,13 +153,7 @@ An important evidence distinction: Husky's compliance lead claims that policies 
 
 **Supporting case evidence:** Case Part 3, Records: Cloud account summary. Main AWS account audit logging is enabled in 1 of 4 regions in use; 14 engineers make infrastructure changes directly in the console. Customer portal logging covers every region in use.
 
-**Likelihood: 3/5 · Impact: 4/5 · Inherent risk: 12/25 (High)**
-
-**Likelihood justification:** Incomplete audit logging does not directly provide an initial access vector but may enable unauthorized activity to remain undetected following the exploitation of other vulnerabilities. Additionally, direct infrastructure changes performed by 14 engineers create a reasonable possibility of erroneous or unauthorized changes occurring without adequate attribution. Limited logging coverage reduces Husky’s ability to investigate incidents, establish accountability and respond effectively.
-
-**Impact justification:** Incomplete audit logging across the main AWS account could significantly impair incident detection, forensic investigation and recovery efforts. These deficiencies could result in prolonged operational disruption, significant financial losses, increased recovery costs and regulatory or contractual consequences where applicable.
-
-Missing logs don’t give someone access. They can let activity go unnoticed (the enabler) and make it harder to figure out what happened and recover (the disabler).
+**Inherent risk score:** 12/25 (High)
 
 ### RC-03: Inadequate storage encryption
 
@@ -167,11 +161,7 @@ Missing logs don’t give someone access. They can let activity go unnoticed (th
 
 **Supporting case evidence:** Case Part 3, cloud account summary (Exhibit B): Nine of 31 S3 buckets in the main account contain unencrypted objects uploaded before January 5, 2023. Husky’s records contain no evidence that the encryption status of those older objects has been reviewed. Automatic encryption of new uploads does not establish the status of older data.
 
-**Likelihood: 3/5 · Impact: 4/5 · Inherent risk: 12/25 (High)**
-
-**Likelihood justification:** Possible (3). The agreed scenario establishes unencrypted objects, not public access or a compromised account. Unauthorized access to the affected stored data remains plausible but requires an additional exposure or access path; encryption alone would not prevent misuse of authorized access.
-
-**Impact justification:** Major (4). Unauthorized disclosure of affected data could cause material financial loss, reputational damage and loss of competitive advantage if sensitive business data is involved. Exact object contents and access permissions are unknown; catastrophic safety impact is not established.
+**Inherent risk score:** 12/25 (High)
 
 ### RC-05: Untested backup recovery
 
@@ -179,13 +169,7 @@ Missing logs don’t give someone access. They can let activity go unnoticed (th
 
 **Supporting case evidence:** Case Part 3, Records: Backups. Fleet Operations Platform has weekly snapshots with no recorded restore test. Customer portal is backed up daily and restoration is tested quarterly.
 
-**Likelihood: 3/5 · Impact: 4/5 · Inherent risk: 12/25 (High)**
-
-**Likelihood justification:** Possible (3). System failure or another disruption could require restoration within the 12-month horizon. Weekly snapshots exist, but no recorded restore test demonstrates their recoverability. No failed restoration or backup failure is documented.
-
-**Impact justification:** Major (4). Incomplete recovery could prolong loss of fleet visibility, disrupt operations and require costly reconstruction. Weekly snapshots may also leave recent data unrecoverable between snapshots. The case does not establish a specific RTO, RPO or actual amount of loss.
-
-The weekly snapshot schedule raises a separate question about how much data Husky can afford to lose (RPO), while restore testing addresses how long recovery could take (RTO). The case does not specify either target.
+**Inherent risk score:** 12/25 (High)
 
 ### RC-06: Inconsistent vulnerability scanning
 
@@ -193,26 +177,38 @@ The weekly snapshot schedule raises a separate question about how much data Husk
 
 **Supporting case evidence:** Case Part 3, Records: Vulnerability scanning. The main AWS account is scanned only when engineering requests it; the portal is scanned monthly and reports are sent to the VA.
 
-**Likelihood: 4/5 · Impact: 4/5 · Inherent risk: 16/25 (High)**
-
-**Likelihood justification:** Likely (4). An on-request scanning schedule creates recurring opportunities for vulnerabilities to remain undiscovered as systems and threats change. Exploitation is credible because detection may be delayed, but the case does not establish specific exploitable vulnerabilities or actual compromise.
-
-**Impact justification:** Major (4). Successful exploitation could lead to unauthorized access, data disclosure, ransomware or prolonged disruption of cloud-supported operations, with material recovery costs and contractual or regulatory consequences where applicable. There is insufficient evidence to rate this general exposure catastrophic.
+**Inherent risk score:** 16/25 (High)
 
 ### RC-08: Inadequate third-party AI oversight
 
 **Risk statement:** Inadequate oversight of third-party AI systems and supplier AI practices may result in the integration of AI-enabled components or training data with unidentified vulnerabilities, inadequate safeguards, or unreliable performance, potentially compromising vehicle safety and resulting in physical harm, financial losses, legal liability, and reputational damage.
 
+**Supporting case evidence:** Case Part 1, Marcus: supplier AI practices have not been examined. Part 3, Vendors and AI records: Merlion firmware uses ML for heat and sensor fusion; Hanbit uses AI vision inspection; LabelForge uses AI-assisted labeling. No vendor contract asks about AI.
+
+**Proposed inherent risk score:** 15/25 (High)
+
 ### RC-09: Inadequate risk-based vendor assessments
 
 **Risk statement:** Reliance on contract value rather than vendor risk exposure and business criticality to determine the level of third-party due diligence could result in the engagement of suppliers with inadequate security practices, insufficient regulatory compliance, or unvalidated product safety capabilities. This could expose Husky to supply chain compromises, unauthorized data disclosure, operational disruptions, and product safety failures, potentially resulting in financial loss, legal liability, physical harm, and reputational damage.
+
+**Supporting case evidence:** Case Part 2, Mei-Lin: smaller contracts do not need full review. Part 3, Vendors: suppliers provide compute units, chassis, maps and labeled data. Vendor Management Policy remains a 2020 draft. Part 4, records 5 and 8: Merlion internal lot qualification; root-cause reports at its discretion.
+
+**Proposed inherent risk score:** 15/25 (High)
 
 ### RC-10: Inadequate AI inventory and model governance
 
 **Risk statement:** The absence of a formal AI inventory and insufficient model governance oversight could result in unidentified AI assets, inadequate deployment traceability, unclear accountability, and undetected model vulnerabilities or performance degradation. These conditions could delay risk identification, incident response, and remediation, potentially resulting in unreliable AI outputs, operational disruptions, threats to human safety, financial loss, legal liability, and reputational damage.
 
+**Supporting case evidence:** Case Part 3, Records: AI. No AI-system inventory; model releases use two-person engineering sign-off with no outside-engineering review. Training-data sources are tracked in engineering spreadsheets. Systems and owners: AI Engineering owns the model training pipeline.
+
+**Proposed inherent risk score:** 15/25 (High)
+
 ### RC-11: Inadequate third-party vehicle access management
 
 **Risk statement:** Inadequate third-party physical access controls, static access credentials, insufficient access monitoring, and inadequate fuel card security could result in unauthorized vehicle access, component tampering, fraudulent transactions, or unauthorized vehicle release. These events could compromise vehicle integrity and operational safety, resulting in potential physical harm, financial loss, operational disruption, legal liability, and reputational damage.
+
+**Supporting case evidence:** Case Part 3, FuelPoint procedure v1 (2025) and agreement: install-set keypad code sent by onboarding email; attendants fuel, inspect and release trucks via tablet; fuel cards kept at register. Audit on 30 days’ notice. ASM-001–003 are simulation assumptions, not findings.
+
+**Proposed inherent risk score:** 15/25 (High)
 
 [Back to Project Deliverables](../README.md#project-deliverables)
