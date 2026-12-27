@@ -46,11 +46,21 @@ The detailed sections below reflect the six reviewed assessments. The workbook a
 
 **Impact justification:** Unauthorized access to systems supporting autonomous vehicle operations could compromise sensitive data, intellectual property and safety-critical software, potentially resulting in severe physical harm, loss of life, operational disruption, financial and legal liability, and threats to organizational viability.
 
+**Risk scenario**
+
 ```mermaid
 flowchart TD
-    A["Password-only access on critical systems"] --> B["Compromised credentials may allow unauthorized access"]
-    B --> C["Source code or fleet operations compromised"]
-    C --> D["Operational loss and possible safety consequences"]
+    A["Control deficiency<br/>MFA not enforced on critical systems"] --> B["Threat event<br/>Compromised credentials may allow unauthorized access"]
+    B --> C["Technical consequences<br/>Source code compromise, unauthorized changes,<br/>data disclosure or operational disruption"]
+    C --> D["Potential enterprise consequences<br/>Human safety, financial or legal liability,<br/>lost partnerships or reputational damage"]
+    classDef gap fill:#DCEEFF,stroke:#3476AD,color:#142B45,stroke-width:1.5px
+    classDef event fill:#FFF1CF,stroke:#A97016,color:#422C0E,stroke-width:1.5px
+    classDef effect fill:#EEE6FF,stroke:#7654B5,color:#32214F,stroke-width:1.5px
+    classDef consequence fill:#FDE5E8,stroke:#AF4A60,color:#521E2B,stroke-width:1.5px
+    class A gap
+    class B event
+    class C effect
+    class D consequence
 ```
 
 ### RC-02: Incomplete cloud audit logging
@@ -67,15 +77,6 @@ flowchart TD
 
 Missing logs don’t give someone access. They can let activity go unnoticed (the enabler) and make it harder to figure out what happened and recover (the disabler).
 
-```mermaid
-flowchart TD
-    A["Unauthorized activity or administrative error"] --> B["Incomplete audit logging"]
-    B --> C["Enabler: activity may go undetected"]
-    B --> D["Disabler: harder to investigate and recover"]
-    C --> E["Potentially prolonged disruption"]
-    D --> E
-```
-
 ### RC-03: Inadequate storage encryption
 
 **Risk statement:** Unencrypted objects remain in 9 of Husky's 31 S3 buckets, with no documented evidence of an encryption review, which could lead to unauthorized disclosure of company data and loss of confidentiality. This could lead to financial loss, legal liability, reputational damage and potential loss of competitive advantage and diminished business value.
@@ -87,13 +88,6 @@ flowchart TD
 **Likelihood justification:** Possible (3). The agreed scenario establishes unencrypted objects, not public access or a compromised account. Unauthorized access to the affected stored data remains plausible but requires an additional exposure or access path; encryption alone would not prevent misuse of authorized access.
 
 **Impact justification:** Major (4). Unauthorized disclosure of affected data could cause material financial loss, reputational damage and loss of competitive advantage if sensitive business data is involved. Exact object contents and access permissions are unknown; catastrophic safety impact is not established.
-
-```mermaid
-flowchart TD
-    A["Older S3 objects lack encryption"] --> B["A separate exposure or access path occurs"]
-    B --> C["Affected data could be disclosed"]
-    C --> D["Confidentiality and business losses"]
-```
 
 ### RC-04: Inadequate infrastructure and software change management
 
@@ -107,11 +101,21 @@ flowchart TD
 
 **Impact justification:** Catastrophic (5). If inadequately reviewed changes affect safety-critical firmware or related vehicle systems, unexpected behavior could cause severe injury or loss of life.
 
+**Risk scenario**
+
 ```mermaid
 flowchart TD
     A["Inadequately reviewed firmware change"] --> B["Unexpected vehicle system behavior"]
     B --> C["Safety-critical system failure"]
     C --> D["Potential severe injury or loss of life"]
+    classDef gap fill:#DCEEFF,stroke:#3476AD,color:#142B45,stroke-width:1.5px
+    classDef event fill:#FFF1CF,stroke:#A97016,color:#422C0E,stroke-width:1.5px
+    classDef effect fill:#EEE6FF,stroke:#7654B5,color:#32214F,stroke-width:1.5px
+    classDef consequence fill:#FDE5E8,stroke:#AF4A60,color:#521E2B,stroke-width:1.5px
+    class A gap
+    class B event
+    class C effect
+    class D consequence
 ```
 
 ### RC-05: Untested backup recovery
@@ -128,13 +132,6 @@ flowchart TD
 
 The weekly snapshot schedule raises a separate question about how much data Husky can afford to lose (RPO), while restore testing addresses how long recovery could take (RTO). The case does not specify either target.
 
-```mermaid
-flowchart TD
-    A["System disruption requires recovery"] --> B["Recoverability of weekly snapshots is unproven"]
-    B --> C["Incomplete recovery or extended downtime"]
-    C --> D["Data loss or reduced fleet visibility"]
-```
-
 ### RC-06: Inconsistent vulnerability scanning
 
 **Risk statement:** Inconsistent vulnerability scanning across Husky's environments could result in security vulnerabilities remaining unidentified and unremediated, increasing the likelihood of exploitation by threat actors. Successful exploitation could result in unauthorized access, data breaches, ransomware incidents, and operational disruptions, potentially leading to financial loss, regulatory penalties where applicable, reputational damage, and diminished business value.
@@ -146,14 +143,6 @@ flowchart TD
 **Likelihood justification:** Likely (4). An on-request scanning schedule creates recurring opportunities for vulnerabilities to remain undiscovered as systems and threats change. Exploitation is credible because detection may be delayed, but the case does not establish specific exploitable vulnerabilities or actual compromise.
 
 **Impact justification:** Major (4). Successful exploitation could lead to unauthorized access, data disclosure, ransomware or prolonged disruption of cloud-supported operations, with material recovery costs and contractual or regulatory consequences where applicable. There is insufficient evidence to rate this general exposure catastrophic.
-
-```mermaid
-flowchart TD
-    A["Inconsistent vulnerability scanning"] --> B["Vulnerabilities remain unidentified"]
-    B --> C["Potential exploitation"]
-    C --> D["Data breach or operational disruption"]
-    D --> E["Financial and reputational damage"]
-```
 
 ## Additional risks recorded in the register
 
