@@ -6,7 +6,7 @@ I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engine
 
 ## Project Deliverables
 
-I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks** and a target of **10 IT general controls (ITGCs)**. A control can address more than one risk, and a risk may need more than one control.
+I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks** and **14 selected baseline IT general controls (ITGCs)**. A control can address more than one risk, and a risk may need more than one control.
 
 1. [Risk Assessment](./01-risk-management/risk-assessment.md)
 2. [Control mappings](./02-control-mappings/README.md)
