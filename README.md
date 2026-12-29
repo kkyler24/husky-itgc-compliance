@@ -36,7 +36,7 @@ I’m starting with the risks in the case, then using them to choose and design 
 
 1. [Risk assessment](./01-risk-management/risk-assessment.md) and [risk register](./01-risk-management/risk-register.md)
 2. [Control mappings](./02-control-mappings/README.md)
-3. [Controls](./03-controls/README.md): Each control has its own workspace for design, technical implementation, testing and compliance automation. Technical demonstrations are limited to selected controls.
+3. [Control Design and Implementation](./03-control-design-and-implementation/README.md): Each control has its own workspace for design, technical implementation, testing and compliance automation. Technical demonstrations are limited to selected controls.
 4. [Exception management](./04-exception-management/README.md)
 5. [Audit and reporting](./05-audit-and-reporting/README.md)
 

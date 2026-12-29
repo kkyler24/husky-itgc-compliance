@@ -19,4 +19,4 @@ Foundational technology controls referenced to FISCAM and NIST SP 800-53.
 | [ITGC-13](./ITGC-13-incident-response/README.md) | Incident response preparedness | FISCAM SM.01.05.01, SM.01.05.02 | RC-07 |
 | [ITGC-14](./ITGC-14-third-party-assurance/README.md) | Risk-based third-party assurance | FISCAM SM.03.02.02; NIST SR-6 | RC-09, RC-11 |
 
-[Back to Controls](../README.md)
+[Back to Control Design and Implementation](../README.md)

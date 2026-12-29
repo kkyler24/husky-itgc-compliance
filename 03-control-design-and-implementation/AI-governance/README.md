@@ -16,4 +16,4 @@ Specialized AI safeguards derived from NIST AI RMF 1.0 outcomes.
 | [AI-10](./AI-10-third-party-monitoring/README.md) | Ongoing third-party AI monitoring | NIST AI RMF 1.0 MANAGE 3.1 | RC-08 |
 | [AI-11](./AI-11-deployment-decisions/README.md) | AI deployment decisions | NIST AI RMF 1.0 MANAGE 1.1 | RC-10 |
 
-[Back to Controls](../README.md)
+[Back to Control Design and Implementation](../README.md)
