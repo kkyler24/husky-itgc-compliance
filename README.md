@@ -1,12 +1,12 @@
 # Husky Engines | ITGC Baseline Controls & Exception Management
 
+A security exception is supposed to buy a team time to fix a problem. It shouldn't become a permanent workaround because nobody remembered when it expired. That's why I started this project.
+
+I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engines-case-study), a fictional autonomous vehicle company, to show what happens after you find a control gap. The case gives me a concrete place to start: the company says it uses MFA everywhere, but the account records tell a different story. What happens when a vendor asks to use that same system without MFA? Who makes the call, what conditions come with the approval, and who follows up when it expires?
+
 ## The problem
 
-Marcus, the CEO of [Husky Engines](https://github.com/kkyler24/husky-engines-case-study), wants the fictional autonomous vehicle company to establish a minimum baseline for compliance. Which controls need to be in place, what should they look like in practice, and how would Husky know they’re working? This project is my answer to that case study question.
-
-I started by using the risk register to decide which gaps the baseline needs to address. From there, I selected IT general controls (ITGCs) that Husky could implement and test. The case gives me a concrete example: Husky says it uses MFA everywhere, but the account records tell a different story. The baseline needs to say where MFA is required and what evidence would show it’s enforced.
-
-Once that rule is clear, there’s a separate question: what if a vendor asks for temporary access without MFA? A security exception is supposed to buy a team time to fix a problem. It shouldn’t become a permanent workaround because nobody remembered when it expired. The exception workflow addresses who makes the call, which safeguards stay in place, and who follows up when it expires.
+Interim CEO Marcus Hale asks: How can we bring Husky Engines to a baseline level of compliance? That’s where I come in. I use the risks and evidence in the case to decide which IT general controls Husky needs, what those controls should look like in practice, and how to verify that they work.
 
 ## My role
 
