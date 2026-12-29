@@ -4,6 +4,32 @@ A security exception is supposed to buy a team time to fix a problem. It shouldn
 
 I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engines-case-study), a fictional autonomous vehicle company, to show what happens after you find a control gap. The case gives me a concrete place to start: the company says it uses MFA everywhere, but the account records tell a different story. What happens when a vendor asks to use that same system without MFA? Who makes the call, what conditions come with the approval, and who follows up when it expires?
 
+## The problem
+
+Husky needs a defensible way to close control gaps and decide when to make a temporary exception. If a vendor needs access before MFA can be enforced, the team still needs to know who owns the risk, what safeguards will stay in place, and when the decision comes up for review. The goal is to be able to show the reasoning and the evidence later, not just that someone said yes.
+
+## My role
+
+I’m the GRC engineer on this solo project. I worked from the case evidence to write and score the risks, select controls, and document why they fit. The case provides the stakeholder perspectives; the assessment and design decisions are mine.
+
+## How I approached it
+
+I rated likelihood and business impact separately, then used the results to prioritize the risks. I drew on FISCAM and NIST SP 800-53 for the baseline ITGCs and used NIST AI RMF 1.0 separately for the AI risks.
+
+I originally started with the exception workflow. The challenge was that an exception only makes sense when there’s a clear rule to make an exception to. So I put risk assessment and control mapping first and kept the vendor MFA scenario as the example I want to test once the rule is defined.
+
+## What the work shows so far
+
+The clearest example is **RC-02**: Husky’s main AWS account had audit logging in only one of four regions in use. I mapped that risk to two controls because generating logs gives the team a record of what happened, while monitoring gives someone a chance to notice and act on it. The mapping gives Husky’s operators a clear objective for each control and gives a reviewer something specific to verify. It doesn’t show the gaps have been fixed or that risk has gone down. That takes implementation and test evidence.
+
+## Tools
+
+I used GitHub and Markdown to document the assessment, risk register, and control mappings. Terraform and AWS are for the temporary lab; Python and GitHub Actions are for repeatable checks and evidence. Those are part of the build, not tools I’m claiming have already run here.
+
+## What I took away
+
+Picking a control is easier than explaining what evidence would convince someone it works. The logging example made that clear: a configuration can show that logs are collected, but it can’t show that anyone reviews them. Keeping those questions separate helps me write a better test later.
+
 ## Project Deliverables
 
 I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks** and **14 selected baseline IT general controls (ITGCs)**. A control can address more than one risk, and a risk may need more than one control.
@@ -16,6 +42,10 @@ I’m starting with the risks in the case, then using them to choose and design 
 6. [Compliance automation](./06-compliance-automation/README.md)
 7. [Exception management](./07-exception-management/README.md)
 8. [Audit and reporting](./08-audit-and-reporting/README.md)
+
+## Where to start
+
+Start with [RC-02 in the Risk Register](./01-risk-management/risk-register.md), then find **ITGC-08** and **ITGC-09** in the [Control Mapping Register](./02-control-mappings/control-mapping-register.md). That shows how I went from case evidence and a risk score to two control objectives. The [Risk Assessment](./01-risk-management/risk-assessment.md) explains how I scored the risks.
 
 <details>
 <summary>Original project notes</summary>
