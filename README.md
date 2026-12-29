@@ -32,16 +32,15 @@ Picking a control is easier than explaining what evidence would convince someone
 
 ## Project Deliverables
 
-I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks** and **14 selected baseline IT general controls (ITGCs)**. A control can address more than one risk, and a risk may need more than one control.
+I’m starting with the risks in the case, then using them to choose and design controls. The project has **11 identified risks**, **14 selected baseline IT general controls (ITGCs)** and **11 AI governance safeguards**. A control can address more than one risk, and a risk may need more than one control.
 
-1. [Risk Assessment](./01-risk-management/risk-assessment.md)
+1. [Risk assessment](./01-risk-management/risk-assessment.md) and [risk register](./01-risk-management/risk-register.md)
 2. [Control mappings](./02-control-mappings/README.md)
-3. [Control design](./03-control-design/README.md)
-4. [Technical implementation](./04-technical-implementation/README.md)
-5. [Control testing](./05-control-testing/README.md)
-6. [Compliance automation](./06-compliance-automation/README.md)
-7. [Exception management](./07-exception-management/README.md)
-8. [Audit and reporting](./08-audit-and-reporting/README.md)
+3. [Controls](./03-controls/README.md): Each control has its own workspace for design, technical implementation, testing and compliance automation. Technical demonstrations are limited to selected controls.
+4. [Exception management](./04-exception-management/README.md)
+5. [Audit and reporting](./05-audit-and-reporting/README.md)
+
+The repository is organized around individual controls while the project follows the same eight-phase methodology: risk assessment, control mapping, control design, technical implementation, control testing, compliance automation, exception management, and audit and reporting.
 
 ## Where to start
 
