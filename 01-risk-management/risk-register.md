@@ -4,7 +4,7 @@
 
 One row per risk. Swipe or scroll right within the table to see the remaining columns.
 
-RC-02 has a confirmed ITGC mapping. Remaining ITGC links are preliminary. The selected AI safeguards are mapped to RC-08 and RC-10 using [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf). One risk can map to multiple controls (one-to-many); one control can also address multiple risks. Mapping and control selection do not establish implementation, operating effectiveness, or residual risk reduction.
+RC-02 has a confirmed ITGC mapping. Remaining ITGC links are preliminary. I mapped 11 safeguards from [NIST AI RMF 1.0](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf) to RC-08 and RC-10. Each risk maps to six safeguards, and both share AI-09 (AI safety evaluation). Mapping and control selection do not establish implementation, operating effectiveness, or residual risk reduction.
 
 | Risk&nbsp;ID | Risk&nbsp;category | Risk | Risk&nbsp;statement | Likelihood&nbsp;score | Likelihood&nbsp;justification | Impact&nbsp;score | Impact&nbsp;justification | Inherent&nbsp;score | Supporting&nbsp;case&nbsp;evidence | Risk&nbsp;owner | Control&nbsp;ID&nbsp;/&nbsp;framework | Control&nbsp;objective | Residual&nbsp;risk&nbsp;score | Next&nbsp;review&nbsp;date |
 | --- | --- | --- | --- | ---: | --- | ---: | --- | ---: | --- | --- | --- | --- | ---: | --- |
