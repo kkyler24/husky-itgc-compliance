@@ -1,21 +1,15 @@
-# ITGC-01 | Multi-factor authentication
+# ITGC-01 | Multi-Factor Authentication
 
-**Source reference:** NIST IA-2(1), IA-2(2)
+| Control attribute | Description |
+| --- | --- |
+| **References** | NIST SP 800-53 Rev. 5: IA-2(1), IA-2(2) |
+| **Control type** | Preventive |
+| **Proposed technology** | AWS IAM Identity Center |
+| **Control objective** | Prevent unauthorized access resulting from compromised credentials by requiring MFA for all in-scope human user accounts. |
+| **Proposed control requirements** | Husky Engines shall enforce MFA for all in-scope privileged and non-privileged human user accounts at every new sign-in. Access to protected systems shall only be granted once MFA is enabled and successfully verified. Users without MFA enabled shall be redirected to set it up at sign-in. |
 
-**Mapped risk(s):** RC-01
+## Current state vs. desired state
 
-## Control objective
+![Current MFA enforcement compared with the proposed sign-in flow: MFA enrollment at sign-in when needed, successful verification before access, and denied access when verification fails.](./mfa-current-vs-desired.png)
 
-Require MFA for in-scope human sign-ins, including privileged and non-privileged accounts.
-
-See the [Control Mapping Register](../../../../02-control-mappings/control-mapping-register.md) and [Risk Register](../../../../01-risk-management/risk-register.md) for the assessed exposures and mapping rationale.
-
-## Current design decisions
-
-- **Authentication rule:** Require MFA for every new in-scope human sign-in, including privileged and non-privileged users.
-- **Proposed technology:** AWS IAM Identity Center using its built-in identity store for workforce single sign-on. This is a design assumption for the fictional case, not evidence of the existing environment.
-- **Known case evidence:** The Fleet Operations Platform and source code repository use passwords only. The existing identity provider is not specified; AWS administrative MFA status and application/repository federation compatibility are unverified.
-
-The control scope, treatment of non-human identities, formal control ownership, enrollment and recovery process, implementation method, exception criteria and evidence/test specifications will be completed during control design. No implementation, operating effectiveness or residual-risk reduction is asserted.
-
-[Back to ITGC baseline](../../README.md)
+[Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
