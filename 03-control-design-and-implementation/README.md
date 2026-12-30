@@ -9,7 +9,7 @@ I’m turning the selected controls into rules Husky Engines could put into prac
 - **Control testing:** Test whether the selected control works and capture passing and failing evidence.
 - **Compliance automation:** Use repeatable checks and record what each run found.
 
-Each individual control folder is the home for its own lifecycle deliverables. Each control contains four folders: `control-design`, `technical-implementation`, `control-testing`, and `compliance-automation`. Shared infrastructure and checks may be referenced across controls; GitHub Actions workflow files live in `.github/workflows/`.
+Each individual control folder is the home for its own lifecycle deliverables. Each control contains four folders: `01-control-design`, `02-technical-implementation`, `03-control-testing`, and `04-compliance-automation`. Shared infrastructure and checks may be referenced across controls; GitHub Actions workflow files live in `.github/workflows/`.
 
 ## Control groups
 
