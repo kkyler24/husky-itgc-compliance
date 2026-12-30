@@ -29,7 +29,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Candidate: AWS Backup restore testing plan/job status where supported and cost-approved; data usability and recovery decisions require verification.
 

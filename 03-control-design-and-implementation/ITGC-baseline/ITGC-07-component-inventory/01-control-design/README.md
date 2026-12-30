@@ -29,7 +29,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Candidate: inventory collection and field completeness/coverage checks; owners and criticality need human validation.
 

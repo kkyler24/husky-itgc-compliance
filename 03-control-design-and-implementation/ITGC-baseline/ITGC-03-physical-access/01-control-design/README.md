@@ -29,7 +29,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Manual-led: physical access and visit controls; linked exception monitoring only. Simulate session evidence; no real vehicle testing.
 

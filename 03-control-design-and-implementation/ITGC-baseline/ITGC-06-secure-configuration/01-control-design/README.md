@@ -38,7 +38,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Candidate: Terraform plan drift on managed resources and AWS Config rules; no drift claim for unmanaged assets or object-level settings.
 

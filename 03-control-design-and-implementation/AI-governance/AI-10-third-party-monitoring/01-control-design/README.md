@@ -29,7 +29,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Manual; automate evidence freshness, due dates and version-change prompts.
 

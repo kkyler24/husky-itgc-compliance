@@ -38,7 +38,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Manual safety judgment; automate results ingestion/threshold checks only for validated test harness. No road tests or claims of product safety compliance.
 

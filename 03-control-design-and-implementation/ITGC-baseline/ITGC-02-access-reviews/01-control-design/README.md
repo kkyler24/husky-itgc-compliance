@@ -38,7 +38,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Primary: compare prior/current actual entitlements with independently approved entitlements and owner recertification; report changes, mismatches and overdue remediation. Human approval is mandatory.
 

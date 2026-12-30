@@ -29,7 +29,6 @@
 
 - [Implementation procedure](../02-technical-implementation/implementation-plan.md)
 - [Control test plan](../03-control-testing/test-plan.md)
-- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
 **Automation boundary:** Primary: verify bucket default settings and object/version encryption evidence independently. Use labeled legacy fixture for negative tests; no actual unencrypted new S3 upload.
 

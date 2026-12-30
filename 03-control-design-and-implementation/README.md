@@ -22,7 +22,6 @@ Individual control IDs, source references and objectives come from the [control 
 
 ## Implementation and testing resources
 
-- [Implementation and testing plan](./implementation-and-testing-plan.md): adaptation of the original workbook, automation candidates and evidence tracking.
 - [Control test register](../05-audit-and-reporting/control-test-register.csv): all 25 safeguards, planned criteria and NOT TESTED status.
 - [Findings register](../05-audit-and-reporting/findings-register.csv): blank template for genuine findings.
 
