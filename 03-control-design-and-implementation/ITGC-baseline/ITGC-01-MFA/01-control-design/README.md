@@ -6,7 +6,7 @@
 | **Control type** | Preventive |
 | **Proposed technology** | AWS IAM Identity Center |
 | **Control objective** | Prevent unauthorized access resulting from compromised credentials by requiring MFA for all in-scope human user accounts. |
-| **Proposed control requirements** | Husky Engines shall enforce MFA for all in-scope privileged and non-privileged human user accounts at every new sign-in. Access to protected systems shall only be granted once MFA is enabled and successfully verified. Users without MFA enabled shall be redirected to set it up at sign-in. |
+| **Proposed control requirements** | Husky Engines shall enforce multi-factor authentication (MFA) through AWS IAM Identity Center at every new sign-in for all in-scope privileged and non-privileged human users. Users without a registered MFA device shall complete enrollment at sign-in before access is granted. All in-scope human IAM users and AWS root users with active sign-in credentials shall have MFA enabled. Security Operations shall review AWS CloudTrail authentication events daily to identify and investigate potential MFA violations. MFA configurations shall be verified weekly and following relevant configuration changes to ensure continued compliance. |
 
 ## Current state vs. desired state
 
