@@ -34,3 +34,6 @@ Inspect the approved rule, scope, roles, frequency, dependencies, exception path
 
 [Control test register](../../../../05-audit-and-reporting/control-test-register.csv) · [Control design](../01-control-design/README.md)
 
+## Approved build scope
+
+FuelPoint exception and proposed just-in-time application sessions: see [EXC-001](../../../../04-exception-management/EXC-001-fuelpoint-tablet-mfa.md). A named attendant receives visit-scoped application access, maximum 30 minutes, revoked server-side on release or expiry, whichever is earlier. The case establishes neither tablet MFA nor automatic revocation; these are design assumptions and safe simulated tests only. No interruption of physical safety procedures.

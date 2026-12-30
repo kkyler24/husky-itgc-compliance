@@ -31,9 +31,12 @@
 - [Control test plan](../03-control-testing/test-plan.md)
 - [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
-**Automation boundary:** Manual priority; automate expiry, transaction mismatch and access-log completeness only once actual equipment/vendor integration is verified. No real vehicle testing.
+**Automation boundary:** Manual-led: physical access and visit controls; linked exception monitoring only. Simulate session evidence; no real vehicle testing.
 
 **References:** [GAO/CIGIE FISCAM (2026)](https://www.gao.gov/products/gao-26-108633)
 
 [Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
 
+## Approved build scope
+
+FuelPoint exception and proposed just-in-time application sessions: see [EXC-001](../../../../04-exception-management/EXC-001-fuelpoint-tablet-mfa.md). A named attendant receives visit-scoped application access, maximum 30 minutes, revoked server-side on release or expiry, whichever is earlier. The case establishes neither tablet MFA nor automatic revocation; these are design assumptions and safe simulated tests only. No interruption of physical safety procedures.

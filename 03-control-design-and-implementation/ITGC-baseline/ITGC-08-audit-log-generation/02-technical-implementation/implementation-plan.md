@@ -25,9 +25,12 @@ For each cycle or occurrence, record control ID, scope/asset or record ID, polic
 
 ## Automation boundary
 
-PRIORITY LAB: verify live trail coverage/status/selectors and sample delivery; Terraform drift only for managed trail settings.
+Supporting: native CloudTrail collection and evidence export for MFA and logging; manually verify required coverage, selectors, delivery and retention. No separate infrastructure automation build.
 
 Implementation code, scripts, workflow definitions, and live results are intentionally left for the practitioner to build. Manual activities remain necessary for items requiring human approval, judgment or unavailable APIs.
 
 [Control design](../01-control-design/README.md) · [Test plan](../03-control-testing/test-plan.md)
 
+## Approved build scope
+
+Native CloudTrail event history is enabled by default for 90 days of management events per region/account; it does not prove full coverage, data events, or long-term retention. Inspect configured trails and delivery against requirements; use read-only evidence collection for the selected controls. No standalone Terraform CloudTrail automation build. [AWS documentation](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html).

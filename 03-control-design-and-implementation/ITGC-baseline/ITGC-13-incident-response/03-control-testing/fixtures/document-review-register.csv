@@ -1,0 +1,7 @@
+record_id,record_type,title,owner,last_completed_utc,next_due_utc,approval_reference
+SYN-D01,POLICY,Incident response plan,Security,2026-01-20,2027-01-20,SYN-APP-D01
+SYN-D02,POLICY,Security policy,Compliance,2025-12-30,2026-12-30,SYN-APP-D02
+SYN-D03,EXERCISE,Incident response tabletop,Security,2026-06-01,2027-06-01,SYN-APP-D03
+SYN-D04,ACTION,Tabletop corrective action,Security,,2027-01-10,
+SYN-D05,POLICY,Vendor security procedure,Procurement,2026-10-01,2027-10-01,
+SYN-D06,POLICY,Access review procedure,IAM,,,

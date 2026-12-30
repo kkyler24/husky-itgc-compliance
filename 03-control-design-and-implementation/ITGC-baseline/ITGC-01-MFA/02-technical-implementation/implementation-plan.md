@@ -24,9 +24,12 @@ For each cycle or occurrence, record control ID, scope/asset or record ID, polic
 
 ## Automation boundary
 
-PRIORITY LAB: automate CloudTrail event and coverage evaluation; root/IAM verification where APIs support; native Identity Center MFA settings separately inspected. Do not infer enforcement from device enrollment, a zero-event interval, or Terraform plan.
+Primary: MFA configuration and authentication evidence checks; validate sign-in behavior separately. FuelPoint exception is scoped to its application, not an AWS MFA bypass.
 
 Implementation code, scripts, workflow definitions, and live results are intentionally left for the practitioner to build. Manual activities remain necessary for items requiring human approval, judgment or unavailable APIs.
 
 [Control design](../01-control-design/README.md) · [Test plan](../03-control-testing/test-plan.md)
 
+## Approved build scope
+
+FuelPoint tablet authentication has a separately scoped proposed application baseline extension and [EXC-001](../../../../04-exception-management/EXC-001-fuelpoint-tablet-mfa.md). It does not waive AWS IAM Identity Center, IAM/root, or customer portal MFA. No exception is active before approval.

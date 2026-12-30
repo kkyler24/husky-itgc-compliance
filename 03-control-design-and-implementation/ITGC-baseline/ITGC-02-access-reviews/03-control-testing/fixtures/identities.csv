@@ -1,0 +1,8 @@
+identity_id,department,role,employment_status
+HUS-DEMO-001,Engineering,Developer,ACTIVE
+HUS-DEMO-002,Fleet Operations,Operations analyst,ACTIVE
+HUS-DEMO-003,Security,Security analyst,ACTIVE
+HUS-DEMO-004,Engineering,Former developer,TERMINATED
+HUS-DEMO-005,Finance,Former analyst,TERMINATED
+HUS-DEMO-006,People,Contractor,ACTIVE
+HUS-DEMO-007,Engineering,Developer,ACTIVE

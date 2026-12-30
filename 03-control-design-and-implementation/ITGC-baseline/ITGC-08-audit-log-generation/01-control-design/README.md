@@ -31,9 +31,12 @@
 - [Control test plan](../03-control-testing/test-plan.md)
 - [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
-**Automation boundary:** PRIORITY LAB: verify live trail coverage/status/selectors and sample delivery; Terraform drift only for managed trail settings.
+**Automation boundary:** Supporting: native CloudTrail collection and evidence export for MFA and logging; manually verify required coverage, selectors, delivery and retention. No separate infrastructure automation build.
 
 **References:** [GAO/CIGIE FISCAM (2026)](https://www.gao.gov/products/gao-26-108633) · [CloudTrail trails](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/cloudtrail-trails.html)
 
 [Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
 
+## Approved build scope
+
+Native CloudTrail event history is enabled by default for 90 days of management events per region/account; it does not prove full coverage, data events, or long-term retention. Inspect configured trails and delivery against requirements; use read-only evidence collection for the selected controls. No standalone Terraform CloudTrail automation build. [AWS documentation](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html).

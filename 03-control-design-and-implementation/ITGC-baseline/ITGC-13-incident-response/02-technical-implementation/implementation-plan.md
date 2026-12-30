@@ -25,9 +25,12 @@ For each cycle or occurrence, record control ID, scope/asset or record ID, polic
 
 ## Automation boundary
 
-Manual; automate document-review reminders and overdue action reporting, not preparedness judgment.
+Supporting: review-due reminders and overdue document/exercise/action tracking; plan maintenance, exercises and approval remain human-led.
 
 Implementation code, scripts, workflow definitions, and live results are intentionally left for the practitioner to build. Manual activities remain necessary for items requiring human approval, judgment or unavailable APIs.
 
 [Control design](../01-control-design/README.md) · [Test plan](../03-control-testing/test-plan.md)
 
+## Approved build scope
+
+Automate checks of documented next review dates, upcoming reminders (30 days), missing review approvals, overdue exercise/corrective action deadlines, and output follow-up owners. Do not approve a policy, conduct an exercise, or infer preparedness from a reminder. [Synthetic date fixtures](../03-control-testing/fixtures/README.md).

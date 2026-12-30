@@ -24,9 +24,12 @@ For each cycle or occurrence, record control ID, scope/asset or record ID, polic
 
 ## Automation boundary
 
-Candidate: collect entitlement lists and overdue review/removal indicators; human owner decides business need.
+Primary: compare prior/current actual entitlements with independently approved entitlements and owner recertification; report changes, mismatches and overdue remediation. Human approval is mandatory.
 
 Implementation code, scripts, workflow definitions, and live results are intentionally left for the practitioner to build. Manual activities remain necessary for items requiring human approval, judgment or unavailable APIs.
 
 [Control design](../01-control-design/README.md) · [Test plan](../03-control-testing/test-plan.md)
 
+## Approved build scope
+
+The primary automation uses labeled synthetic identity, approved entitlement, prior actual and current actual snapshots. Normalize identity, scope, permission and source (direct/group); resolve effective grants and compare current actual to approved baseline and prior actual. Flag unexpected, missing, newly granted, removed, terminated-user and stale approval records. Owner decisions and remediation sign-off remain human; missing evidence is inconclusive and no script grants or revokes access. See [fixtures](../03-control-testing/fixtures/README.md) from the design/implementation directory.

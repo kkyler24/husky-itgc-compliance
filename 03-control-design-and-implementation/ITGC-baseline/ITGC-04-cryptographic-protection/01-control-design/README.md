@@ -31,9 +31,12 @@
 - [Control test plan](../03-control-testing/test-plan.md)
 - [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
-**Automation boundary:** PRIORITY LAB candidate: check supported bucket configuration and object metadata independently; simulate legacy unencrypted status with explicitly labeled fixture, since new S3 uploads automatically encrypt. No claim of real unencrypted uploads.
+**Automation boundary:** Primary: verify bucket default settings and object/version encryption evidence independently. Use labeled legacy fixture for negative tests; no actual unencrypted new S3 upload.
 
 **References:** [GAO/CIGIE FISCAM (2026)](https://www.gao.gov/products/gao-26-108633) · [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) · [S3 encryption FAQ](https://docs.aws.amazon.com/AmazonS3/latest/userguide/default-encryption-faq.html)
 
 [Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
 
+## Approved build scope
+
+Automate bucket default configuration plus independent object/version metadata checks; keep legacy unencrypted fixtures distinct from live S3. Retain evidence of failure, approved change, and retest. Missing object metadata is inconclusive. No exception counted as PASS.

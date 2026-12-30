@@ -25,9 +25,12 @@ For each cycle or occurrence, record control ID, scope/asset or record ID, polic
 
 ## Automation boundary
 
-Manual priority; automate expiry, transaction mismatch and access-log completeness only once actual equipment/vendor integration is verified. No real vehicle testing.
+Manual-led: physical access and visit controls; linked exception monitoring only. Simulate session evidence; no real vehicle testing.
 
 Implementation code, scripts, workflow definitions, and live results are intentionally left for the practitioner to build. Manual activities remain necessary for items requiring human approval, judgment or unavailable APIs.
 
 [Control design](../01-control-design/README.md) · [Test plan](../03-control-testing/test-plan.md)
 
+## Approved build scope
+
+FuelPoint exception and proposed just-in-time application sessions: see [EXC-001](../../../../04-exception-management/EXC-001-fuelpoint-tablet-mfa.md). A named attendant receives visit-scoped application access, maximum 30 minutes, revoked server-side on release or expiry, whichever is earlier. The case establishes neither tablet MFA nor automatic revocation; these are design assumptions and safe simulated tests only. No interruption of physical safety procedures.

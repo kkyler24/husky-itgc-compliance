@@ -47,3 +47,6 @@ No actual outcomes are populated. Record each executed scenario separately in re
 
 [Control test register](../../../../05-audit-and-reporting/control-test-register.csv) · [Control design](../01-control-design/README.md)
 
+## Approved build scope
+
+FuelPoint tablet authentication has a separately scoped proposed application baseline extension and [EXC-001](../../../../04-exception-management/EXC-001-fuelpoint-tablet-mfa.md). It does not waive AWS IAM Identity Center, IAM/root, or customer portal MFA. No exception is active before approval.

@@ -1,0 +1,7 @@
+identity_id,scope,permission,grant_source,snapshot_utc
+HUS-DEMO-001,lab-main,Developer,DIRECT,2027-01-15T12:00:00Z
+HUS-DEMO-001,lab-main,Administrator,DIRECT,2027-01-15T12:00:00Z
+HUS-DEMO-003,lab-main,SecurityAudit,DIRECT,2027-01-15T12:00:00Z
+HUS-DEMO-005,lab-main,ReadOnly,DIRECT,2027-01-15T12:00:00Z
+HUS-DEMO-006,lab-main,ReadOnly,DIRECT,2027-01-15T12:00:00Z
+HUS-DEMO-007,lab-main,Developer,GROUP:eng-lab,2027-01-15T12:00:00Z

@@ -39,9 +39,12 @@
 - [Control test plan](../03-control-testing/test-plan.md)
 - [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
-**Automation boundary:** PRIORITY LAB: automate CloudTrail event and coverage evaluation; root/IAM verification where APIs support; native Identity Center MFA settings separately inspected. Do not infer enforcement from device enrollment, a zero-event interval, or Terraform plan.
+**Automation boundary:** Primary: MFA configuration and authentication evidence checks; validate sign-in behavior separately. FuelPoint exception is scoped to its application, not an AWS MFA bypass.
 
 **References:** [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) · [Always-on MFA](https://docs.aws.amazon.com/singlesignon/latest/userguide/mfa-getting-started.html) · [Device enrollment](https://docs.aws.amazon.com/singlesignon/latest/userguide/how-to-configure-mfa-device-enforcement.html) · [Sign-in events](https://docs.aws.amazon.com/singlesignon/latest/userguide/understanding-sign-in-events.html) · [IAM security best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
 
 [Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
 
+## Approved build scope
+
+FuelPoint tablet authentication has a separately scoped proposed application baseline extension and [EXC-001](../../../../04-exception-management/EXC-001-fuelpoint-tablet-mfa.md). It does not waive AWS IAM Identity Center, IAM/root, or customer portal MFA. No exception is active before approval.

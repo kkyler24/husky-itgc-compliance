@@ -25,9 +25,12 @@ For each cycle or occurrence, record control ID, scope/asset or record ID, polic
 
 ## Automation boundary
 
-PRIORITY LAB candidate: check supported bucket configuration and object metadata independently; simulate legacy unencrypted status with explicitly labeled fixture, since new S3 uploads automatically encrypt. No claim of real unencrypted uploads.
+Primary: verify bucket default settings and object/version encryption evidence independently. Use labeled legacy fixture for negative tests; no actual unencrypted new S3 upload.
 
 Implementation code, scripts, workflow definitions, and live results are intentionally left for the practitioner to build. Manual activities remain necessary for items requiring human approval, judgment or unavailable APIs.
 
 [Control design](../01-control-design/README.md) · [Test plan](../03-control-testing/test-plan.md)
 
+## Approved build scope
+
+Automate bucket default configuration plus independent object/version metadata checks; keep legacy unencrypted fixtures distinct from live S3. Retain evidence of failure, approved change, and retest. Missing object metadata is inconclusive. No exception counted as PASS.

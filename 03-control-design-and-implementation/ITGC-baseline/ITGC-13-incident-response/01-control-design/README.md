@@ -31,9 +31,12 @@
 - [Control test plan](../03-control-testing/test-plan.md)
 - [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
-**Automation boundary:** Manual; automate document-review reminders and overdue action reporting, not preparedness judgment.
+**Automation boundary:** Supporting: review-due reminders and overdue document/exercise/action tracking; plan maintenance, exercises and approval remain human-led.
 
 **References:** [GAO/CIGIE FISCAM (2026)](https://www.gao.gov/products/gao-26-108633)
 
 [Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
 
+## Approved build scope
+
+Automate checks of documented next review dates, upcoming reminders (30 days), missing review approvals, overdue exercise/corrective action deadlines, and output follow-up owners. Do not approve a policy, conduct an exercise, or infer preparedness from a reminder. [Synthetic date fixtures](../03-control-testing/fixtures/README.md).

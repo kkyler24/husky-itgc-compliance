@@ -34,3 +34,6 @@ Inspect the approved rule, scope, roles, frequency, dependencies, exception path
 
 [Control test register](../../../../05-audit-and-reporting/control-test-register.csv) · [Control design](../01-control-design/README.md)
 
+## Approved build scope
+
+Automate checks of documented next review dates, upcoming reminders (30 days), missing review approvals, overdue exercise/corrective action deadlines, and output follow-up owners. Do not approve a policy, conduct an exercise, or infer preparedness from a reminder. [Synthetic date fixtures](fixtures/README.md).

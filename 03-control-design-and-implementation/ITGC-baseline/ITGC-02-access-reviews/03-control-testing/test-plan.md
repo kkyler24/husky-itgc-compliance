@@ -18,7 +18,7 @@ Inspect the approved rule, scope, roles, frequency, dependencies, exception path
 4. When safe, validate a negative scenario using a permitted isolated lab or clearly labeled synthetic record; do not compromise real resources or operational safety. Expected rejection/detection is a passing negative test.
 5. Document deviations in the [findings register](../../../../05-audit-and-reporting/findings-register.csv); retest after remediation using new evidence, retaining original results.
 
-**PASS:** Every sampled permission has documented current need and owner decision; identified inappropriate access is removed by deadline or has authorized unexpired exception.
+**PASS:** Every sampled permission has documented current need and owner decision; identified inappropriate access is removed by deadline. Verified applicable exceptions are reported separately.
 
 **FAIL:** Evidence shows the defined criteria are not met, and no verified, applicable approved exception covers the deviation. Record the specific failed criterion and evidence.
 
@@ -34,3 +34,6 @@ Inspect the approved rule, scope, roles, frequency, dependencies, exception path
 
 [Control test register](../../../../05-audit-and-reporting/control-test-register.csv) · [Control design](../01-control-design/README.md)
 
+## Approved build scope
+
+The primary automation uses labeled synthetic identity, approved entitlement, prior actual and current actual snapshots. Normalize identity, scope, permission and source (direct/group); resolve effective grants and compare current actual to approved baseline and prior actual. Flag unexpected, missing, newly granted, removed, terminated-user and stale approval records. Owner decisions and remediation sign-off remain human; missing evidence is inconclusive and no script grants or revokes access. See [fixtures](fixtures/README.md) from the design/implementation directory.

@@ -18,7 +18,7 @@ Inspect the approved rule, scope, roles, frequency, dependencies, exception path
 4. When safe, validate a negative scenario using a permitted isolated lab or clearly labeled synthetic record; do not compromise real resources or operational safety. Expected rejection/detection is a passing negative test.
 5. Document deviations in the [findings register](../../../../05-audit-and-reporting/findings-register.csv); retest after remediation using new evidence, retaining original results.
 
-**PASS:** Approved default encryption enabled and all in-scope object/versions have acceptable encryption status or valid exception. Unknown/missing metadata is inconclusive; default alone is insufficient.
+**PASS:** Approved default encryption enabled and all in-scope object/versions have acceptable encryption status. Verified applicable exceptions are reported separately. Unknown/missing metadata is inconclusive; default alone is insufficient.
 
 **FAIL:** Evidence shows the defined criteria are not met, and no verified, applicable approved exception covers the deviation. Record the specific failed criterion and evidence.
 
@@ -45,3 +45,6 @@ No actual outcomes are populated. Record each executed scenario separately in re
 
 [Control test register](../../../../05-audit-and-reporting/control-test-register.csv) · [Control design](../01-control-design/README.md)
 
+## Approved build scope
+
+Automate bucket default configuration plus independent object/version metadata checks; keep legacy unencrypted fixtures distinct from live S3. Retain evidence of failure, approved change, and retest. Missing object metadata is inconclusive. No exception counted as PASS.

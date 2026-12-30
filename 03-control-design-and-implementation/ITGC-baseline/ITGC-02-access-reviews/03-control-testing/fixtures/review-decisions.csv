@@ -1,0 +1,6 @@
+identity_id,scope,permission,reviewer,decision,decision_reference,decision_utc
+HUS-DEMO-001,lab-main,Developer,Engineering owner,RETAIN,SYN-REV-01,2027-01-15T11:00:00Z
+HUS-DEMO-001,lab-main,Administrator,Engineering owner,REMOVE,SYN-REV-02,2027-01-15T11:00:00Z
+HUS-DEMO-003,lab-main,SecurityAudit,Security owner,RETAIN,SYN-REV-03,2027-01-15T11:00:00Z
+HUS-DEMO-005,lab-main,ReadOnly,Finance owner,REMOVE,SYN-REV-04,2027-01-15T11:00:00Z
+HUS-DEMO-007,lab-main,Developer,Engineering owner,RETAIN,SYN-REV-05,2027-01-15T11:00:00Z

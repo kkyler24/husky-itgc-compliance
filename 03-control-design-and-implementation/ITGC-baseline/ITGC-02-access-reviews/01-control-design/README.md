@@ -40,9 +40,12 @@
 - [Control test plan](../03-control-testing/test-plan.md)
 - [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
 
-**Automation boundary:** Candidate: collect entitlement lists and overdue review/removal indicators; human owner decides business need.
+**Automation boundary:** Primary: compare prior/current actual entitlements with independently approved entitlements and owner recertification; report changes, mismatches and overdue remediation. Human approval is mandatory.
 
 **References:** [GAO/CIGIE FISCAM (2026)](https://www.gao.gov/products/gao-26-108633) · [IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html)
 
 [Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
 
+## Approved build scope
+
+The primary automation uses labeled synthetic identity, approved entitlement, prior actual and current actual snapshots. Normalize identity, scope, permission and source (direct/group); resolve effective grants and compare current actual to approved baseline and prior actual. Flag unexpected, missing, newly granted, removed, terminated-user and stale approval records. Owner decisions and remediation sign-off remain human; missing evidence is inconclusive and no script grants or revokes access. See [fixtures](../03-control-testing/fixtures/README.md) from the design/implementation directory.

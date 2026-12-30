@@ -1,0 +1,8 @@
+identity_id,scope,permission,owner,approval_id,valid_from_utc,valid_until_utc
+HUS-DEMO-001,lab-main,Developer,Engineering owner,SYN-APP-01,2026-12-01T00:00:00Z,2027-04-01T00:00:00Z
+HUS-DEMO-002,lab-main,ReadOnly,Fleet Operations owner,SYN-APP-02,2026-12-01T00:00:00Z,2027-04-01T00:00:00Z
+HUS-DEMO-003,lab-main,SecurityAudit,Security owner,SYN-APP-03,2027-01-10T00:00:00Z,2027-04-01T00:00:00Z
+HUS-DEMO-004,lab-main,Developer,Engineering owner,SYN-APP-04,2026-12-01T00:00:00Z,2027-01-05T00:00:00Z
+HUS-DEMO-005,lab-main,ReadOnly,Finance owner,SYN-APP-05,2026-12-01T00:00:00Z,2027-01-05T00:00:00Z
+HUS-DEMO-006,lab-main,ReadOnly,People owner,SYN-APP-06,2026-12-01T00:00:00Z,2027-01-10T00:00:00Z
+HUS-DEMO-007,lab-main,Developer,Engineering owner,SYN-APP-07,2026-12-01T00:00:00Z,2027-04-01T00:00:00Z
