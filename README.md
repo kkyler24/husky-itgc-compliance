@@ -1,12 +1,24 @@
 # Husky Engines | ITGC Baseline Controls & Exception Management
 
-A security exception is supposed to buy a team time to fix a problem. It shouldn't become a permanent workaround because nobody remembered when it expired. That's why I started this project.
+[Husky Engines](https://github.com/kkyler24/husky-engines-case-study) is an international autonomous vehicle company that develops self-driving technology, operates a driverless freight fleet across the United States, and supplies autonomous driving systems to commercial fleet customers in Europe.
 
-I'm using my [Husky Engines case study](https://github.com/kkyler24/husky-engines-case-study), a fictional autonomous vehicle company, to show what happens after you find a control gap. The case gives me a concrete place to start: the company says it uses MFA everywhere, but the account records tell a different story. What happens when a vendor asks to use that same system without MFA? Who makes the call, what conditions come with the approval, and who follows up when it expires?
+Following the departure of founder Rhea Calloway, Marcus Hale steps into the role of interim CEO. While experienced in engineering and product development, Marcus now faces a broader set of challenges involving security, regulatory compliance, operational risk and third-party oversight.
 
-## The problem
+This project focuses on answering one of his primary questions: **How can Husky Engines achieve a baseline level of compliance without disrupting business operations?**
 
-Interim CEO Marcus Hale asks: How can we bring Husky Engines to a baseline level of compliance? That’s where I come in. I use the risks and evidence in the case to decide which IT general controls Husky needs, what those controls should look like in practice, and how to verify that they work.
+Through risk assessment, control design, technical implementation and compliance automation, I aim to establish foundational IT general controls, address emerging AI governance risks, and develop a structured approach to managing security exceptions when baseline requirements cannot immediately be met.
+
+## The Problem
+
+Interim CEO Marcus Hale asks: **How can we bring Husky Engines to a baseline level of compliance?**
+
+## The Solution
+
+To address this challenge, I will identify, assess, score and prioritize organizational risks, select and map appropriate controls, and design safeguards to mitigate those risks.
+
+I will then technically implement selected controls, test their effectiveness, and automate compliance monitoring, evidence collection and configuration drift detection. The project will also establish a structured exception management process and reassess residual risk based on control testing results.
+
+Together, these activities aim to establish a measurable, sustainable and defensible compliance baseline for Husky Engines.
 
 ## My role
 
@@ -14,17 +26,33 @@ I’m the GRC engineer on this solo project. I worked from the case evidence to 
 
 ## How I approached it
 
-I rated likelihood and business impact separately, then used the results to prioritize the risks. I drew on FISCAM and NIST SP 800-53 for the baseline ITGCs and used NIST AI RMF 1.0 separately for the AI risks.
+I began by reviewing Husky Engines' case evidence to understand its business operations, critical systems, existing safeguards and areas of exposure.
 
-I originally started with the exception workflow. The challenge was that an exception only makes sense when there’s a clear rule to make an exception to. So I put risk assessment and control mapping first and kept the vendor MFA scenario as the example I want to test once the rule is defined.
+Rather than attempting to address every identified risk, I focused on what was essential to maintaining secure, reliable business operations and establishing a defensible compliance baseline.
+
+I assessed the selected risks using a NIST SP 800-30 Rev. 1-informed methodology, evaluating likelihood and business impact separately to prioritize 11 risks for treatment.
+
+From there, I selected and mapped 14 foundational IT general controls using FISCAM and NIST SP 800-53, supplemented by 11 AI governance safeguards derived from NIST AI RMF 1.0.
 
 ## What the work shows so far
 
 The clearest example is **RC-02**: Husky’s main AWS account had audit logging in only one of four regions in use. I mapped that risk to two controls because generating logs gives the team a record of what happened, while monitoring gives someone a chance to notice and act on it. The mapping gives Husky’s operators a clear objective for each control and gives a reviewer something specific to verify. It doesn’t show the gaps have been fixed or that risk has gone down. That takes implementation and test evidence.
 
-## Tools
+## Tools, Frameworks & Methodologies
 
-I used GitHub and Markdown to document the assessment, risk register, and control mappings. Terraform and AWS are for the temporary lab; Python and GitHub Actions are for repeatable checks and evidence. Those are part of the build, not tools I’m claiming have already run here.
+### Frameworks and Assessment Methodologies
+- **GAO FISCAM (2026):** IT general control selection and evaluation.
+- **NIST SP 800-53 Rev. 5:** Security and privacy control selection.
+- **NIST AI RMF 1.0:** AI risk management and governance.
+- **NIST SP 800-30 Rev. 1:** Risk assessment methodology.
+- **5 × 5 Risk Matrix:** Semi-quantitative likelihood and impact scoring, with tailored risk thresholds.
+
+### Software and Technical Tools
+- **Microsoft Excel:** Risk register development and risk scoring.
+- **Amazon Web Services (AWS):** Cloud infrastructure and security controls.
+- **Terraform:** Infrastructure as code and configuration drift detection.
+- **Python:** Automated compliance checks and evidence collection.
+- **GitHub Actions:** Continuous compliance monitoring and automated workflows.
 
 ## What I took away
 
@@ -48,17 +76,5 @@ Start with [RC-02 in the Risk Register](./01-risk-management/risk-register.md), 
 
 <details>
 <summary>Original project notes</summary>
-
-These notes capture the original exception workflow idea. The deliverables above follow the current build order.
-
-## What I'm building
-
-1. **Intake and approval.** A GitHub issue form for the business reason, the data involved, and the safeguards that would stay in place. A likelihood × impact rubric guides who can approve it and for how long.
-2. **A risk register.** I’m bringing my IT general controls (ITGC) work into the same project. The register connects findings from access reviews, change approvals, and other control checks to an owner, a decision, and a follow-up date.
-3. **Checks and evidence.** Python and GitHub Actions will flag incomplete records, mismatched scores, expired exceptions, and overdue policy reviews. I’m also planning an access control policy, an exception procedure, sample council minutes, and a management response to an audit finding.
-
-## What I want to prove first
-
-One vendor MFA exception, from request to approval to follow-up. I'll use fictional records to show a failing run when that exception expires, then a passing run after a documented decision resolves the finding. The run report will show what was checked and why it passed or failed.
 
 </details>
