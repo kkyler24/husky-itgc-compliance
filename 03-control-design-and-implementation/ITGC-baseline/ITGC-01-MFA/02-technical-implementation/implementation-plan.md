@@ -1,7 +1,5 @@
 # ITGC-01 | Implementation procedure
 
-**Status:** This is the proposed operating procedure; it does not assert that Husky has implemented the safeguard. Any AWS/service capability requires scope, permissions and cost validation before deployment. Do not use employer data or live vehicle systems.
-
 **Accountable control owner:** IAM lead (proposed); Security Operations reviews events.
 
 **Technology/process:** AWS IAM Identity Center (native directory), IAM, CloudTrail.
