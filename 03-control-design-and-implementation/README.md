@@ -19,3 +19,11 @@ Each individual control folder is the home for its own lifecycle deliverables. E
 Individual control IDs, source references and objectives come from the [control mapping register](../02-control-mappings/control-mapping-register.md). These describe selected safeguards, not evidence that the safeguards have been implemented or are operating effectively.
 
 [Back to Project Deliverables](../README.md#project-deliverables)
+
+## Implementation and testing resources
+
+- [Implementation and testing plan](./implementation-and-testing-plan.md): adaptation of the original workbook, automation candidates and evidence tracking.
+- [Control test register](../05-audit-and-reporting/control-test-register.csv): all 25 safeguards, planned criteria and NOT TESTED status.
+- [Findings register](../05-audit-and-reporting/findings-register.csv): blank template for genuine findings.
+
+The individual design and procedure specifications are proposed, not evidence of deployment. Technical code, automated checks and results are intentionally left for the practitioner to develop.

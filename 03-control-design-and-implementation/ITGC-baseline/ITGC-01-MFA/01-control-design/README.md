@@ -13,3 +13,35 @@
 ![Current MFA enforcement compared with the proposed sign-in flow: MFA enrollment at sign-in when needed, successful verification before access, and denied access when verification fails.](./mfa-current-vs-desired.png)
 
 [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
+
+## Associated risk
+
+### RC-01: Inconsistent MFA enforcement
+
+**Inherent risk:** **20/25 · Critical**  
+**Registered risk owner:** Security team lead (Tom Lindqvist) · IT and Security
+
+**Risk statement (from the risk register):** Due to MFA not being enforced on the Fleet operation platform and the source code repository, this could result in an attacker gaining unauthorized access to critical systems and source code. This could potentially result in threat to human safety, financial loss and reputational damage.
+
+**Supporting case evidence:** Case Part 3, Records: Identity report (November). 1,412 accounts; 861 enrolled in MFA. Email and customer portal require it; Fleet Operations Platform and source code repository use passwords only.
+
+## Scope, roles and cadence
+
+- **Scope:** In-scope workforce sign-in paths, AWS root and human IAM sign-ins; no workload identities.
+- **Proposed control owner:** IAM lead (proposed); Security Operations reviews events.
+- **Frequency:** Every new sign-in; daily event review; weekly and after relevant changes configuration checks.
+- **Technology boundary:** Identity Center's native MFA settings are configured separately; Terraform manages only supported resources. Application federation and alternate sign-in routes require separate verification.
+- **Expected evidence:** Identity Center settings, sign-in challenge/verification and completed sign-in events, scope inventory, daily review, weekly checks.
+
+## Implementation and assessment
+
+- [Implementation procedure](../02-technical-implementation/implementation-plan.md)
+- [Control test plan](../03-control-testing/test-plan.md)
+- [Automation scope](../../../implementation-and-testing-plan.md#automation-scope)
+
+**Automation boundary:** PRIORITY LAB: automate CloudTrail event and coverage evaluation; root/IAM verification where APIs support; native Identity Center MFA settings separately inspected. Do not infer enforcement from device enrollment, a zero-event interval, or Terraform plan.
+
+**References:** [NIST SP 800-53 Rev. 5](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final) · [Always-on MFA](https://docs.aws.amazon.com/singlesignon/latest/userguide/mfa-getting-started.html) · [Device enrollment](https://docs.aws.amazon.com/singlesignon/latest/userguide/how-to-configure-mfa-device-enforcement.html) · [Sign-in events](https://docs.aws.amazon.com/singlesignon/latest/userguide/understanding-sign-in-events.html) · [IAM security best practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html)
+
+[Risk register](../../../../01-risk-management/risk-register.md) · [Control mapping register](../../../../02-control-mappings/control-mapping-register.md) · [Explore Husky case files](https://github.com/kkyler24/husky-engines-case-study)
+
